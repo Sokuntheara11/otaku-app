@@ -1,0 +1,22 @@
+name: otaku
+description: Otaku - Anime Tracker built with Flutter, powered by the Jikan API.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  http: ^1.2.0              # REST calls to the Jikan API
+  provider: ^6.1.2          # State management (theme + favorites)
+  shared_preferences: ^2.2.2 # Persist favorites + theme locally
+  cached_network_image: ^3.3.1 # Smooth poster loading
+  url_launcher: ^6.2.5      # Open trailer URLs
+  google_fonts: ^6.2.1      # Typography
+
+flutter:
+  uses-material-design: true
